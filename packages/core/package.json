@@ -32,12 +32,12 @@
     "test:memory": "node --expose-gc tests/memory.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "1.62.1",
-    "@rollup/plugin-node-resolve": "^16.0.1",
-    "@types/node": "^24.0.0",
-    "rollup": "^4.46.2",
-    "typescript": "^5.9.2",
-    "vite": "^8.2.2"
+    "@playwright/test": "1.66.0",
+    "@rollup/plugin-node-resolve": "^16.1.0",
+    "@types/node": "^26.6.12",
+    "rollup": "^4.71.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
   },
   "engines": {
     "node": ">=22"
